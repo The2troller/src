@@ -14,8 +14,11 @@ find_package(ament_cmake REQUIRED)
 install(PROGRAMS nodes/particles_manager.py DESTINATION lib/${PROJECT_NAME})
 install(PROGRAMS nodes/explore.py DESTINATION lib/${PROJECT_NAME})
 install(PROGRAMS nodes/client.py DESTINATION lib/${PROJECT_NAME})
+install(PROGRAMS nodes/particles_manager.py DESTINATION lib/${PROJECT_NAME})
+install(PROGRAMS nodes/sensor_model.py DESTINATION lib/${PROJECT_NAME})
 
 install(DIRECTORY launch DESTINATION share/${PROJECT_NAME}/)
+install(DIRECTORY files DESTINATION share/${PROJECT_NAME}/)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
